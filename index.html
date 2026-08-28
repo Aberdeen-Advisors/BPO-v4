@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BPO Hub Transition — Command Center</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon-blue.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ======================= APP SHELL ======================= -->
+<div id="app">
+
+  <div class="topbar">
+    <img class="logo" src="assets/logo-white.svg" alt="Aberdeen Advisors">
+    <div class="divider"></div>
+    <div class="app-title"><b>BPO Hub Transition</b> — Command Center</div>
+    <span class="demo-badge">Demo — illustrative data</span>
+    <div class="spacer"></div>
+    <div class="data-stamp" id="data-stamp"></div>
+    <div class="role-switch" id="role-switch" role="group" aria-label="Demo role"></div>
+    <div id="admin-slot" style="position:relative;"></div>
+  </div>
+
+  <div class="filterbar" id="filterbar">
+    <span class="fb-label">Filters</span>
+    <span id="filter-chips" style="display:contents;"></span>
+    <span class="role-count" id="role-count"></span>
+  </div>
+
+  <div class="shell">
+    <nav class="slicer-rail" id="slicer-rail" aria-label="Slicers"></nav>
+
+    <main class="canvas">
+      <section class="page active" id="page-1" data-title="Transition Summary">
+        <div class="page-head">
+          <div>
+            <h2>Transition Summary</h2>
+            <p>Execution-team view of conversion progress and savings realization against plan — where we are behind, and why.</p>
+          </div>
+          <span class="page-badge">Exec / Program level</span>
+        </div>
+        <div id="p1-body"></div>
+      </section>
+
+      <section class="page" id="page-2" data-title="Onshore View">
+        <div class="page-head">
+          <div>
+            <h2>Onshore View</h2>
+            <p>Onshore footprint at baseline — where headcount and cost concentrate, and which roles are harder to convert.</p>
+          </div>
+          <span class="page-badge">Source footprint</span>
+        </div>
+        <div id="p2-body"></div>
+      </section>
+
+      <section class="page" id="page-3" data-title="Indonesia View">
+        <div class="page-head">
+          <div>
+            <h2>Indonesia View</h2>
+            <p>BPO Hub build-out — hires, onboarding, knowledge transfer, and stabilization into active delivery.</p>
+          </div>
+          <span class="page-badge">Delivery build-out</span>
+        </div>
+        <div id="p3-body"></div>
+      </section>
+
+      <section class="page" id="page-4" data-title="Variance Detail">
+        <div class="page-head">
+          <div>
+            <h2>Variance Detail — Headcount &amp; Cost</h2>
+            <p>Function-level variance against plan, in both roles and dollars, with consistent RAG thresholds applied to each.</p>
+          </div>
+          <span class="page-badge">Detailed variance</span>
+        </div>
+        <div id="p4-body"></div>
+      </section>
+
+      <section class="page" id="page-5" data-title="Savings &amp; Projection">
+        <div class="page-head">
+          <div>
+            <h2>Savings Realization &amp; Projection</h2>
+            <p>Where we actually stand, whether pace is improving, and where we land at year end — with adjustable scenarios.</p>
+          </div>
+          <span class="page-badge">Forecast &amp; scenarios</span>
+        </div>
+        <div id="p5-body"></div>
+      </section>
+
+      <section class="page" id="page-6" data-title="Workforce Mix & Vendor Footprint">
+        <div class="page-head">
+          <div>
+            <h2>Workforce Mix &amp; Vendor Footprint</h2>
+            <p>Composition against the 70/30 target, vendor concentration, contract exposure and location alignment.</p>
+          </div>
+          <span class="page-badge">Workforce composition</span>
+        </div>
+        <div id="p6-body"></div>
+      </section>
+
+      <section class="page" id="page-7" data-title="Workforce Planning & Forecast">
+        <div class="page-head">
+          <div>
+            <h2>Workforce Planning &amp; Forecast</h2>
+            <p>Where the workforce has been, where it is heading, and whether requirement, funding and assignment line up.</p>
+          </div>
+          <span class="page-badge">Forward view</span>
+        </div>
+        <div id="p7-body"></div>
+      </section>
+
+      <section class="page" id="page-8" data-title="Work Management & Execution">
+        <div class="page-head">
+          <div>
+            <h2>Work Management &amp; Execution</h2>
+            <p>Initiatives, dependencies, trigger points and the action items that carry decisions into the operating cadence.</p>
+          </div>
+          <span class="page-badge">Execution</span>
+        </div>
+        <div id="p8-body"></div>
+      </section>
+
+      <section class="page" id="page-9" data-title="Metric Dictionary & Definitions">
+        <div class="page-head">
+          <div>
+            <h2>Metric Dictionary &amp; Definitions</h2>
+            <p>One certified definition per metric, with the switches that change the answer made explicit.</p>
+          </div>
+          <span class="page-badge">Governance</span>
+        </div>
+        <div id="p9-body"></div>
+      </section>
+
+      <section class="page" id="page-10" data-title="Integration & Export">
+        <div class="page-head">
+          <div>
+            <h2>Integration &amp; Export</h2>
+            <p>How a governed backend feeds every front end, and the exports that are live today.</p>
+          </div>
+          <span class="page-badge">Ecosystem</span>
+        </div>
+        <div id="p10-body"></div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="pagetabs" id="pagetabs" aria-label="Report pages">
+    <span class="tabgroup">Transition</span>
+    <button class="pagetab active" data-page="1"><span class="tabnum">01</span>Summary</button>
+    <button class="pagetab" data-page="2"><span class="tabnum">02</span>Onshore</button>
+    <button class="pagetab" data-page="3"><span class="tabnum">03</span>Indonesia</button>
+    <button class="pagetab" data-page="4"><span class="tabnum">04</span>Variance</button>
+    <button class="pagetab" data-page="5"><span class="tabnum">05</span>Savings</button>
+    <span class="tabgroup">Workforce</span>
+    <button class="pagetab" data-page="6"><span class="tabnum">06</span>Mix</button>
+    <button class="pagetab" data-page="7"><span class="tabnum">07</span>Planning</button>
+    <span class="tabgroup">Execution</span>
+    <button class="pagetab" data-page="8"><span class="tabnum">08</span>Work Mgmt</button>
+    <span class="tabgroup">Reference</span>
+    <button class="pagetab" data-page="9"><span class="tabnum">09</span>Metrics</button>
+    <button class="pagetab" data-page="10"><span class="tabnum">10</span>Integrations</button>
+  </nav>
+
+  <button id="chat-fab" aria-label="Ask the data assistant">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 3.5C2 2.7 2.7 2 3.5 2h9c.8 0 1.5.7 1.5 1.5v6c0 .8-.7 1.5-1.5 1.5H6l-3 3v-3h.5A1.5 1.5 0 0 1 2 9.5v-6Z" fill="#09375F"/></svg>
+    Ask the data
+  </button>
+
+  <aside id="chat-panel" aria-label="Data assistant">
+    <div class="chat-head">
+      <div>
+        <h4>Transition Data Assistant</h4>
+        <span class="chat-sub" id="chat-asof">Demo mode — illustrative data</span>
+      </div>
+      <button id="chat-close" aria-label="Close">×</button>
+    </div>
+    <div class="chat-body" id="chat-body"></div>
+    <div class="chat-input">
+      <input type="text" id="chat-text" placeholder="Ask about exits, savings, functions…" autocomplete="off">
+      <button id="chat-send">Send</button>
+    </div>
+  </aside>
+
+</div>
+
+<div class="modal-backdrop" id="modal-backdrop"><div class="modal" id="modal-box"></div></div>
+<div class="info-pop" id="info-pop"></div>
+<div id="toast"></div>
+
+<!-- CDN dependencies, then app scripts in dependency order (no modules — works from file://) -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/workforce.js"></script>
+<script src="js/metrics.js"></script>
+<script src="js/forecast.js"></script>
+<script src="js/app.js"></script>
+<script src="js/app-workforce.js"></script>
+<script src="js/exports.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/upload.js"></script>
+</body>
+</html>
